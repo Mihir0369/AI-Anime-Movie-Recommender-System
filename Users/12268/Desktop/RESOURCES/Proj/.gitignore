@@ -1,0 +1,13 @@
+#Python generate files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+#virtual environments
+.venv
+animeenv
+
+.env
